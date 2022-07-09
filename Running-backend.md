@@ -1,5 +1,6 @@
 1. Clone the project if you haven't already
-1. Open up a virtual environment. Navigate to where your python virtual environment file is with the command `source ./activate`. (your terminal prompt should look different, that lets you know you're in the vm)
-1. Navigate to the project's directory, /LifeLog, and change directory to `/backend`
-1. Install the system requirements, `pip install -r requirements.txt`
+1. Open up a virtual environment. Navigate to where your python virtual environment file is with the command `source ./activate` (your terminal prompt should look different, that lets you know you're in the vm)
+1. Navigate to the project's directory, `/LifeLog`, and change directory to `/backend`
+1. Install the system requirements using the command `pip install -r requirements.txt`
+1. Start the backend using the command `python manage.py runserver`
 
